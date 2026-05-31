@@ -1,0 +1,6 @@
+com\saucedemo\automation\tests\LoginTest.class
+com\saucedemo\automation\tests\ProductTest.class
+com\saucedemo\automation\tests\CartTest.class
+com\saucedemo\automation\base\BaseTest.class
+com\saucedemo\automation\listeners\TestListener.class
+com\saucedemo\automation\tests\CheckoutTest.class
